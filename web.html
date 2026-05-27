@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Bukya Charan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Bukya Charan</div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm Bukya Charan 👋</h1>
+            <p>I am a frontend developer who loves building websites. I am currently learning responsive design!</p>
+            <a href="#projects" class="btn">See My Work</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Hello! My name is Bukya Charan and I am a 3rd year Computer Science and Engineering student. I am doing an internship as a frontend developer intern. I really enjoy making websites and I am learning new things every day.</p>
+                <p>In my free time I like to play video games and watch tutorials on YouTube to improve my coding skills. This portfolio is one of my first projects where I tried to make everything responsive.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-box">
+                    <h3>5+</h3>
+                    <p>Projects Done</p>
+                </div>
+                <div class="stat-box">
+                    <h3>2</h3>
+                    <p>Years Learning</p>
+                </div>
+                <div class="stat-box">
+                    <h3>3</h3>
+                    <p>Internships</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2>My Skills</h2>
+        <p class="section-subtitle">Here are some things I know how to do (still learning!)</p>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML</h3>
+                <p>I know how to structure web pages with proper semantic tags</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>Styling and making things look nice including media queries</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Basic JavaScript for interactivity and DOM manipulation</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">📱</div>
+                <h3>Responsive Design</h3>
+                <p>Currently learning how to make websites work on all screen sizes</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
+        <p class="section-subtitle">Things I have built so far</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x200/FF6B6B/ffffff?text=Todo+App" alt="Todo App screenshot">
+                <div class="project-info">
+                    <h3>Todo List App</h3>
+                    <p>A simple todo list where you can add and delete tasks. Made with HTML, CSS and JavaScript.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="#" class="btn btn-small">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x200/4ECDC4/ffffff?text=Weather+App" alt="Weather App screenshot">
+                <div class="project-info">
+                    <h3>Weather App</h3>
+                    <p>Shows weather for any city using an API. I learned how to use fetch() for this one.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">API</span>
+                    </div>
+                    <a href="#" class="btn btn-small">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://via.placeholder.com/400x200/45B7D1/ffffff?text=Portfolio" alt="Portfolio screenshot">
+                <div class="project-info">
+                    <h3>This Portfolio! (Week 2 Task)</h3>
+                    <p>This responsive portfolio website is my Week 2 internship task. Focused on media queries.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Responsive</span>
+                    </div>
+                    <a href="#" class="btn btn-small">You're Here!</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <p class="section-subtitle">Feel free to reach out!</p>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <p>bukyacharan03@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <p>Hyderabad, India</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <input type="text" placeholder="Your Name" class="form-input">
+                <input type="email" placeholder="Your Email" class="form-input">
+                <textarea placeholder="Your Message" class="form-input" rows="5"></textarea>
+                <button class="btn" onclick="alert('Message sent!')">Send Message</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Made by Bukya Charan | Week 2 Internship Task | 2026</p>
+        <p style="font-size: 12px; margin-top: 5px;">Built with HTML & CSS 🙂</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', function() {
+            navLinks.classList.toggle('open');
+            hamburger.classList.toggle('active');
+        });
+
+        const links = navLinks.querySelectorAll('a');
+        links.forEach(function(link) {
+            link.addEventListener('click', function() {
+                navLinks.classList.remove('open');
+                hamburger.classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
